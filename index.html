@@ -1,134 +1,440 @@
+<!DOCTYPE html>
 
-    Planned Planthood
-    Meny
-    Hem
-    Historik
-    Tips
-    Kontakt
+<html lang="sv-SE">
 
-    Våra uppskattade växter
-    Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, ex vero harum recusandae et, nemo ea, non fugit sapiente sit dolore autem! Expedita illo deleniti maiores harum consequatur debitis hic.
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Planned Planthood</title>
 
-    Anmäl dig till vårt nyhetsbrev så du inte missar en utsådd!
-    Skicka
+    <link href="style.css" rel="stylesheet" />
+</head>
 
-    Alla våra växter
+<body>
+    <header class="site-header">
+        <div class="site-header__wrapper">
+            <img src="./assets/images/logo.svg" alt="Seeds" class="site-header__logo">
+            <p class="site-header__text">PLANNED PARENTHOOD</p>
+        </div>
+        <!-- Meny -->
+        <section class="site-header__menu">
+            <a href="/" class="site-header__link">Hem</a>
+            <a href="#" class="site-header__link">Historik</a>
+            <a href="#" class="site-header__link">Tips</a>
+            <a href="#" class="site-header__link">Kontakt</a>
+        </section>
+        <img src="./assets/images/icon-menu.svg" alt="Menu" class="site-header__hamburger">
+    </header>
 
-    Gurka
-    Blommor
-    Ätbart
-    Grönska
-    Gurka växer snabbt, är enkel att odla och ger mängder med gurkor, bara man är noga med vattning,
-    omplantering,
-    duschning och gödsling.
-    Coolio
-    2024-04-01
+    <main role="content" id="content">
 
-    Tomat
-    Solälskande
-    Lättodlat
-    Ätbart
-    En perfekt grönsak att odla på balkongen eller i trädgården. Ger riklig skörd under sommaren.
-    Anna Odlare
-    2024-12-05
+        <section class="main-body">
+            <section class="main-body__content-cell">
+                <h1 class="main-body__heading">Våra uppskattade växter</h1>
+                <p class="main-body__text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, ex vero harum recusandae et,
+                    nemo ea, non fugit sapiente sit dolore autem! Expedita illo deleniti maiores harum consequatur
+                    debitis hic.
+                </p>
+            </section>
 
-    Pelargon
-    Dekorativ
-    Färgstark
-    Tålig
-    Blommor
-    En vacker och lättskött blomma som trivs både inne och ute under sommaren.
-    Blomsterkalle
-    2024-12-03
+            <section class="main-body__collage">
+                <img src="https://picsum.photos/1200/800?random=13" alt="Lorem ipsum" class="main-body__image main-body__image--one">
+                <img src="https://picsum.photos/1200/800?random=14" alt="Lorem ipsum" class="main-body__image main-body__image--two">
+                <img src="https://picsum.photos/1200/800?random=15" alt="Lorem ipsum" class="main-body__image main-body__image--three">
+                <img src="https://picsum.photos/1200/800?random=16" alt="Lorem ipsum" class="main-body__image main-body__planting-four">
+                <img src="https://picsum.photos/1200/800?random=17" alt="Lorem ipsum" class="main-body__image main-body__planting-five">
+                <img src="https://picsum.photos/1200/800?random=18" alt="Lorem ipsum" class="main-body__image main-body__planting-six">
+            </section>
 
-    Basilika
-    Dekorativ
-    Färgstark
-    Tålig
-    En fantastisk krydda för pastarätter och sallader. Trivs bäst i ett soligt fönster.
-    Krydd-Malin
-    2024-12-07
 
-    Sallad
-    Snabbväxande
-    Ätbart
-    Grönska
-    Sallad är en av de enklaste grönsakerna att odla och ger snabba resultat för färska måltider.
-    Grönis
-    2024-12-06
+            <section class="main-body__eye-catcher">
+                <div class="main-body__catch-wrapper">
+                    <h2 class="main-body__catch-heading">Anmäl dig till vårt nyhetsbrev så du inte missar en utsådd!
+                    </h2>
+                    <form class="main-body__form">
+                        <input type="email" name="email"
+                        class="main-body__email"
+                        id="user-email"
+                        required
+                        autocomplete="email"
+                        placeholder="name@domain.se"
+                        />
+                        <button type="submit" class="main-body__btn--submit">Skicka</button>
+                    </form>
+                </div>
+                <div class="main-body__icon-wrapper">
+                    <img src="./assets/images/icon-planting.svg" alt="Seeds" class="main-body__planting-icon">
+                </div>
+            </section>
 
-    Ormbunke
-    Luftfuktande
-    Grönska
-    Dekorativ
-    En klassisk växt som passar perfekt i badrummet eller på skuggiga platser.
-    Naturvännen
-    2024-12-08
+            <section class="main-body__card-cell">
 
-    Gurka
-    Blommor
-    Ätbart
-    Grönska
-    Gurka växer snabbt, är enkel att odla och ger mängder med gurkor, bara man är noga med vattning,
-    omplantering,
-    duschning och gödsling.
-    Coolio
-    2024-04-01
+                <h2 class="main-body__heading">Alla våra växter</h2>
 
-    Tomat
-    Solälskande
-    Lättodlat
-    Ätbart
-    En perfekt grönsak att odla på balkongen eller i trädgården. Ger riklig skörd under sommaren.
-    Anna Odlare
-    2024-12-05
+                <div class="main-body__cards">
 
-    Pelargon
-    Dekorativ
-    Färgstark
-    Tålig
-    Blommor
-    En vacker och lättskött blomma som trivs både inne och ute under sommaren.
-    Blomsterkalle
-    2024-12-03
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=1" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+            
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--flower">Blommor</p>
+                                <p class="main-body__category main-body__category--edible">Ätbart</p>
+                                <p class="main-body__category main-body__category--green">Grönska</p>
+                            </div>
+                            <h3 class="main-body__card-title">Gurka</h3>
+                            <p class="main-body__card-text">Gurka växer snabbt, är enkel att odla och ger mängder med
+                                gurkor, bara man är noga med vattning,
+                                omplantering, duschning och gödsling.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=1" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Coolio</a>
+                                    <time datetime="2024-04-01">2024-04-01</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
 
-    Basilika
-    Dekorativ
-    Färgstark
-    Tålig
-    En fantastisk krydda för pastarätter och sallader. Trivs bäst i ett soligt fönster.
-    Krydd-Malin
-    2024-12-07
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=2" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
 
-    Sallad
-    Snabbväxande
-    Ätbart
-    Grönska
-    Sallad är en av de enklaste grönsakerna att odla och ger snabba resultat för färska måltider.
-    Grönis
-    2024-12-06
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--sunloving">Solälskande</p>
+                                <p class="main-body__category main-body__category--easy">Lättodlat</p>
+                                <p class="main-body__category main-body__category--edible">Ätbart</p>
+                            </div>
+                            <h3 class="main-body__card-title">Tomat</h3>
+                            <p class="main-body__card-text">En perfekt grönsak att odla på balkongen eller i trädgården.
+                                Ger riklig skörd under sommaren.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=2" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Anna Odlare</a>
+                                    <time datetime="2024-12-05">2024-12-05</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
 
-    Ormbunke
-    Luftfuktande
-    Grönska
-    Dekorativ
-    En klassisk växt som passar perfekt i badrummet eller på skuggiga platser.
-    Naturvännen
-    2024-12-08
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=3" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
 
-    Våra tidigare odlingar
-    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ratione quia eos pariatur deserunt veritatis. Tenetur, ipsum! Iusto delectus ipsam esse pariatur rerum eveniet nostrum, dolor distinctio nam quaerat doloribus?
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--decorative">Dekorativ</p>
+                                <p class="main-body__category main-body__category--colorful">Färgstark</p>
+                                <p class="main-body__category main-body__category--robust">Tålig</p>
+                                <p class="main-body__category main-body__category--flower">Blommor</p>
+                            </div>
+                            <h3 class="main-body__card-title">Pelargon</h3>
+                            <p class="main-body__card-text">En vacker och lättskött blomma som trivs både inne och ute
+                                under sommaren.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=3" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Blomsterkalle</a>
+                                    <time datetime="2024-12-03">2024-12-03</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
 
-    Planterade plantor
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=4" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
 
-    Om oss
-    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque, veniam ducimus aut sint atque ullam alias perspiciatis fuga. Consequuntur nesciunt ea corrupti aperiam fugit inventore ratione earum. Iure, eius molestias?
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--decorative">Dekorativ</p>
+                                <p class="main-body__category main-body__category--colorful">Färgstark</p>
+                                <p class="main-body__category main-body__category--robust">Tålig</p>
+                            </div>
+                            <h3 class="main-body__card-title">Basilika</h3>
+                            <p class="main-body__card-text">En fantastisk krydda för pastarätter och sallader. Trivs
+                                bäst i ett soligt fönster.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=4" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Krydd-Malin</a>
+                                    <time datetime="2024-12-07">2024-12-07</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
 
-    Telefon: 020-1234567
-    E-post: info@plannedplant.com
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=5" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
 
-    Hem
-    Historik
-    Tips
-    Kontakt
- 
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--fast">Snabbväxande</p>
+                                <p class="main-body__category main-body__category--edible">Ätbart</p>
+                                <p class="main-body__category main-body__category--green">Grönska</p>
+                            </div>
+                            <h3 class="main-body__card-title">Sallad</h3>
+                            <p class="main-body__card-text">Sallad är en av de enklaste grönsakerna att odla och ger
+                                snabba resultat för färska måltider.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=5" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Grönis</a>
+                                    <time datetime="2024-12-06">2024-12-06</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=6" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--air">Luftfuktande</p>
+                                <p class="main-body__category main-body__category--green">Grönska</p>
+                                <p class="main-body__category main-body__category--decorative">Dekorativ</p>
+
+                            </div>
+                            <h3 class="main-body__card-title">Ormbunke</h3>
+                            <p class="main-body__card-text">En klassisk växt som passar perfekt i badrummet eller på
+                                skuggiga platser.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=6" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Naturvännen</a>
+                                    <time datetime="2024-04-01">2024-12-08</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=7" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--flower">Blommor</p>
+                                <p class="main-body__category main-body__category--edible">Ätbart</p>
+                                <p class="main-body__category main-body__category--green">Grönska</p>
+                            </div>
+                            <h3 class="main-body__card-title">Gurka</h3>
+                            <p class="main-body__card-text">Gurka växer snabbt, är enkel att odla och ger mängder med
+                                gurkor, bara man är noga med vattning,
+                                omplantering, duschning och gödsling.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=7" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Coolio</a>
+                                    <time datetime="2024-04-01">2024-04-01</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=8" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--sunloving">Solälskande</p>
+                                <p class="main-body__category main-body__category--easy">Lättodlat</p>
+                                <p class="main-body__category main-body__category--edible">Ätbart</p>
+                            </div>
+                            <h3 class="main-body__card-title">Tomat</h3>
+                            <p class="main-body__card-text">En perfekt grönsak att odla på balkongen eller i trädgården.
+                                Ger riklig skörd under sommaren.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=8" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Anna Odlare</a>
+                                    <time datetime="2024-12-05">2024-12-05</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=9" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--decorative">Dekorativ</p>
+                                <p class="main-body__category main-body__category--colorful">Färgstark</p>
+                                <p class="main-body__category main-body__category--robust">Tålig</p>
+                                <p class="main-body__category main-body__category--flower">Blommor</p>
+                            </div>
+                            <h3 class="main-body__card-title">Pelargon</h3>
+                            <p class="main-body__card-text">En vacker och lättskött blomma som trivs både inne och ute
+                                under sommaren.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=9" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Blomsterkalle</a>
+                                    <time datetime="2024-12-03">2024-12-03</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=10" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--decorative">Dekorativ</p>
+                                <p class="main-body__category main-body__category--colorful">Färgstark</p>
+                                <p class="main-body__category main-body__category--robust">Tålig</p>
+                            </div>
+                            <h3 class="main-body__card-title">Basilika</h3>
+                            <p class="main-body__card-text">En fantastisk krydda för pastarätter och sallader. Trivs
+                                bäst i ett soligt fönster.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=10" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Krydd-Malin</a>
+                                    <time datetime="2024-12-07">2024-12-07</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=11" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--fast">Snabbväxande</p>
+                                <p class="main-body__category main-body__category--edible">Ätbart</p>
+                                <p class="main-body__category main-body__category--green">Grönska</p>
+                            </div>
+                            <h3 class="main-body__card-title">Sallad</h3>
+                            <p class="main-body__card-text">Sallad är en av de enklaste grönsakerna att odla och ger
+                                snabba resultat för färska måltider.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=11" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Grönis</a>
+                                    <time datetime="2024-12-06">2024-12-06</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+
+                    <section class="main-body__card">
+                        <div class="main-body__image-wrapper">
+                            <img src="https://picsum.photos/200/300?random=12" class="main-body__card-image"
+                                alt="lorem ipsum">
+                        </div>
+
+                        <section class="main-body__card-body">
+                            <div class="main-body__category-wrapper">
+                                <p class="main-body__category main-body__category--air">Luftfuktande</p>
+                                <p class="main-body__category main-body__category--green">Grönska</p>
+                                <p class="main-body__category main-body__category--decorative">Dekorativ</p>
+
+                            </div>
+                            <h3 class="main-body__card-title">Ormbunke</h3>
+                            <p class="main-body__card-text">En klassisk växt som passar perfekt i badrummet eller på
+                                skuggiga platser.</p>
+                            <section class="main-body__profile">
+                                <img src="https://i.pravatar.cc/50?random=12" alt="profile picture"
+                                    class="main-body__profile-image">
+                                <div class="main-body__profile-wrapper">
+                                    <a href="#" class="main-body__profile-name">Naturvännen</a>
+                                    <time datetime="2024-04-01">2024-12-08</time>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+                </div>
+            </section>
+        
+
+        <section class="main-body__eye-catcher">
+            <div class="main-body__icon-wrapper">
+                <img src="./assets/images/icon-planting.svg" alt="Seeds" class="main-body__planting-icon">
+            </div>
+            <div class="main-body__catch-wrapper">
+                <h2 class="main-body__catch-heading">Våra tidigare odlingar</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ratione quia eos pariatur
+                    deserunt veritatis. Tenetur, ipsum! Iusto delectus ipsam esse pariatur rerum eveniet nostrum, dolor
+                    distinctio nam quaerat doloribus?</p>
+                <a href="#" class="main-body__link">
+                    Planterade plantor
+                </a>
+            </div>
+        </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__about">
+            <h2 class="site-footer__heading">Om oss</h2>
+            <p class="site-footer__text">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Neque, veniam ducimus aut sint atque ullam
+                alias perspiciatis fuga. Consequuntur nesciunt ea corrupti aperiam fugit inventore ratione earum. Iure,
+                eius molestias?
+            </p>
+
+            <section class="site-footer__contact">
+                <p>Telefon: 020-1234567</p>
+                <p>E-post: info@plannedplant.com</p>
+            </section>
+        </div>
+
+        <section class="site-footer__menu">
+            <a href="/" class="site-footer__link">Hem</a>
+            <a href="#" class="site-footer__link">Historik</a>
+            <a href="#" class="site-footer__link">Tips</a>
+            <a href="#" class="site-footer__link">Kontakt</a>
+        </section>
+    </footer>
+</body>
+
+
+</html>
